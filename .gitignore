@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+build/Release
+
+# TypeScript
+*.tsbuildinfo
+
+# Compiled Swift helper binary
+helpers/is-screen-recorded
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode-test
+.eslintcache
+
+# npm
+.npm
+*.tgz
