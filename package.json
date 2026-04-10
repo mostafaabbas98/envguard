@@ -2,16 +2,18 @@
   "name": "envguard",
   "version": "1.0.0",
   "description": "",
-  "main": "main.js",
+  "main": "dist/main/index.js",
   "scripts": {
-    "start": "electronmon .",
+    "start": "tsc && electronmon .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "Mostafa Abbas",
   "license": "ISC",
   "devDependencies": {
+    "@types/node": "^25.6.0",
     "electron": "^41.2.0",
-    "electronmon": "^2.0.4"
+    "electronmon": "^2.0.4",
+    "typescript": "^6.0.2"
   }
 }
